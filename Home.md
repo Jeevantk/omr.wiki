@@ -4,7 +4,8 @@ I have started by removing text in the Sheet Music with the help of tesseract.
 
 
 A note on detecting bar lines
-
+The source image
+![](https://github.com/Jeevantk/omr/blob/master/stave_samples/1.jpg?raw=true)
 I used vertical line detection for detecting bar-lines along with other stems of other notes
 
 It outputted all the stems of various notes along with bar-lines .I thought of applying distance transform to get detect the heads of various notes so as to remove them from the group and to get the only the bar lines.
